@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#f7f3ec"/>
+  <rect width="800" height="265" fill="#d8ebff"/>
+  <path d="M0 290 160 220 290 250 435 140 600 255 750 210 800 235V500H0Z" fill="#9ba8b1"/>
+  <path d="M0 330 180 250 300 310 455 180 615 300 800 250V500H0Z" fill="#c8ced4"/>
+  <path d="M455 180 515 70 575 180Z" fill="#8a8f96"/>
+  <path d="M520 110 540 145 500 145Z" fill="#ffffff" opacity="0.75"/>
+  <rect x="130" y="305" width="520" height="120" rx="12" fill="#f7f8f4"/>
+  <rect x="170" y="265" width="85" height="80" fill="#f3f4ef"/>
+  <rect x="285" y="245" width="100" height="100" fill="#f8f9f6"/>
+  <rect x="415" y="265" width="90" height="80" fill="#f1f2ee"/>
+  <rect x="530" y="275" width="80" height="70" fill="#fafaf8"/>
+  <g stroke="#c1a45e" stroke-width="6">
+    <path d="M170 265 212 230 255 265Z" fill="#ceb067"/>
+    <path d="M285 245 335 205 385 245Z" fill="#ceb067"/>
+    <path d="M415 265 460 228 505 265Z" fill="#ceb067"/>
+    <path d="M530 275 570 242 610 275Z" fill="#ceb067"/>
+  </g>
+</svg>

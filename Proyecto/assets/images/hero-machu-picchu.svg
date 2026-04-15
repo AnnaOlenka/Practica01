@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Paisaje inspirado en Machu Picchu</title>
+  <desc id="desc">Montañas, andenes y cielo al amanecer representando un destino turístico del Perú.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd88a"/>
+      <stop offset="55%" stop-color="#f5f3d1"/>
+      <stop offset="100%" stop-color="#d2ecff"/>
+    </linearGradient>
+    <linearGradient id="mountainA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f5f53"/>
+      <stop offset="100%" stop-color="#103d36"/>
+    </linearGradient>
+    <linearGradient id="mountainB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#52876d"/>
+      <stop offset="100%" stop-color="#284f43"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="930" cy="140" r="70" fill="#ffbf54" opacity="0.85"/>
+  <path d="M0 410 120 340 250 392 365 280 450 330 590 210 770 320 890 220 1010 320 1130 250 1200 295V800H0Z" fill="url(#mountainB)"/>
+  <path d="M0 490 125 430 220 470 390 300 520 400 700 250 850 405 960 320 1100 420 1200 390V800H0Z" fill="url(#mountainA)"/>
+  <path d="M460 430 650 365 810 470 720 560 520 565 390 490Z" fill="#6a7e48"/>
+  <path d="M320 495 620 405 820 500 820 560 320 560Z" fill="#97aa5d"/>
+  <path d="M350 515H790" stroke="#d8e2ac" stroke-width="10" stroke-linecap="round"/>
+  <path d="M380 545H760" stroke="#d8e2ac" stroke-width="10" stroke-linecap="round"/>
+  <path d="M410 575H720" stroke="#d8e2ac" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#c9b594">
+    <rect x="490" y="470" width="58" height="42" rx="4"/>
+    <rect x="552" y="452" width="64" height="60" rx="4"/>
+    <rect x="620" y="466" width="56" height="46" rx="4"/>
+    <rect x="530" y="520" width="72" height="45" rx="4"/>
+    <rect x="607" y="520" width="72" height="45" rx="4"/>
+  </g>
+  <g stroke="#826d4d" stroke-width="5">
+    <path d="M490 470 519 448 548 470Z" fill="#7d6240"/>
+    <path d="M552 452 584 430 616 452Z" fill="#7d6240"/>
+    <path d="M620 466 648 445 676 466Z" fill="#7d6240"/>
+    <path d="M530 520 566 495 602 520Z" fill="#7d6240"/>
+    <path d="M607 520 643 495 679 520Z" fill="#7d6240"/>
+  </g>
+  <path d="M0 635C170 585 330 605 470 655S820 735 1200 640V800H0Z" fill="#355f3f"/>
+</svg>
